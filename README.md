@@ -1,2 +1,2 @@
-# cashflow-chat
-Chat型のキャッシュフロー管理アプリ
+# cashflow-chat_forked
+Created with CodeSandbox
